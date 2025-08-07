@@ -1,0 +1,15 @@
+
+.navbar-nav .nav-link {
+    font-size: 14px;
+    letter-spacing: 0.5px;
+  }
+  
+  .input-group input::placeholder {
+    font-size: 13px;
+  }
+  
+  .dropdown-menu {
+    border-radius: 0;
+    border: 1px solid #ddd;
+  }
+  
