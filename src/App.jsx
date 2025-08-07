@@ -15,7 +15,6 @@ import Wishlist from './Components/Wishlist';
 import Bag from './Components/Bag';
 import Login from "./Components/Profile/Login";
 import SignUp from "./Components/Profile/SignUp";
-import ContactUs from "./Components/Profile/ContactUs";
 import Orders from "./Components/Profile/Orders"
 import Addresses from "./Components/Profile/Addresses"
 
@@ -37,13 +36,9 @@ function App() {
         <Route path='/wishlist' element={<Wishlist />} />
         <Route path='/bag' element={<Bag />} />
         <Route path="/login" element={<Login />} />
-        <Route path="/signup" element={<SignUp />} />
-        <Route path="/contactus" element={<ContactUs />} />
+        <Route path="/signup" element={<SignUp />} />      
         <Route path="/orders" element={<Orders/>}/>
         <Route path="/addresses" element={<Addresses/>}/>
-
-
-        
       </Routes>
 
     </>
